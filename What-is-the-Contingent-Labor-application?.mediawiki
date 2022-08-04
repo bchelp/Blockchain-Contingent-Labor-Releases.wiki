@@ -16,4 +16,4 @@
 <p>- We are integrated with Infinite's Spandan system, Artech’s Beacon system, and IBM's ILC system. We will integrate with the other suppliers payroll systems as well as we move forward with onboarding.
 <br><br>
 <p>We send all fully verified timesheets from our application to ILC (*if applicable)–removing the need for manual entry into ILC. Please reach out to our team at BCHelp@us.ibm.com with any questions!</p>
-<p>[[Back to Homepage|Home]]
+[[Back to Homepage|Home]]
