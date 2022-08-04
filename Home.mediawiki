@@ -1,0 +1,11 @@
+<b>WELCOME TO THE CONTINGENT LABOR WIKI!</b>
+<p>Click one of the links below to read our documentation</p>
+<br>
+<p><b>Overview</b></p>
+<p>[[What is the Contingent Labor application?|What is the Contingent Labor application?]]</p>
+<p> PO rules for my country </p>
+<p> Glossary</p>
+<br>
+<p><b>How to...</b><p></p>
+<p>Login <p></p>
+<p>Navigate Dashboard Landing page <p></p>
