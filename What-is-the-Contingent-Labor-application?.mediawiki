@@ -1,0 +1,19 @@
+<b>OVERVIEW</b>
+<p>Contingent Labor on IBM Blockchain is an initiative launched back in Feb 2017. We have built this application with design help from our core labor suppliers, with Infinite being our initial pilot partner (and now production partner). Over the last several months, with agreement from IBM's Procurement Business and our core suppliers, we've been rolling this solution out to contractors in various lines of business. </p>
+<br>
+<p>This application streamlines the way we procure, manage and pay for contractor resources leveraging Blockchain technology. Through a Shared Ledger we start by associating contractor resources to their respective purchase orders. We then track time and expenses against those purchase orders (leveraging Smart Contacts to govern transactions). After Consensus is earned, we can then trigger payment to labor suppliers for service rendered.</p>
+<br>
+<b>Benefits</b>
+<p>- Tracking contractor resources, time, and expenses against POs --> real-time tracking of value on PO</p>
+<p>- Single source of truth for timesheets</p>
+<p>- Eliminates discrepancies over hours worked as we gain consensus from Buyer (IBM or Kyndryl) Manager and Supplier Account Manager for all timesheets submitted</p>
+<p>- Invoice reconciliation will be performed within app, streamlined efficiencies</p>
+<br>
+<b>Supplier integration</b>
+<p>- We’ve onboarded Infinite, Artech, Collabera, Experis/Manpower, and CTG suppliers in the US. We are working towards onboarding Non-Core US Suppliers. 
+<p>- Infinite pulls all pending and verified timesheets from our application to send to their payroll (removing the need for manual entry into Spandan). 
+<p>- Artech is taking only all verified timesheets from our application to send to their payroll (removing the need for manual entry into Beacon). It is very important these timesheets are verified in a timely manner so as not to delay payment for the contractors.
+<p>- We are integrated with Infinite's Spandan system, Artech’s Beacon system, and IBM's ILC system. We will integrate with the other suppliers payroll systems as well as we move forward with onboarding.
+<br><br>
+<p>We send all fully verified timesheets from our application to ILC (*if applicable)–removing the need for manual entry into ILC. Please reach out to our team at BCHelp@us.ibm.com with any questions!</p>
+<p>[[Back to Homepage|Home]]
